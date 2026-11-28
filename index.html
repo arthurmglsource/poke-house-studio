@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffd7e8"><title>Poke House — Faz o teu bowl</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="scene.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="flow.css"><script defer src="shelf.js"></script><script defer src="engine.js"></script></head>
+<body>
+<header><a class="brand" href="#inicio" aria-label="Poke House, início"><span class="wordmark">Poke House</span></a><div class="nav-rule"></div><span class="nav-title">Cria o teu bowl</span><button id="help" type="button"><span class="question">?</span> Como funciona</button></header>
+<main id="inicio">
+<section id="intro" aria-labelledby="headline">
+<div class="hero-copy"><div class="eyebrow"><i></i> POKE HOUSE STUDIO</div><h1 id="headline">FAZ O<br>TEU BOWL<span>.</span></h1><p>Escolhe os ingredientes.<br>Nós tratamos do resto.</p><button id="start" class="primary">COMEÇAR <b>↗</b></button></div>
+<div class="hero-product"><button type="button" id="lid" aria-label="Abrir a caixa e começar"></button><div class="annotation"><svg viewBox="0 0 84 46" aria-hidden="true"><path d="M80 35Q34 52 13 9m0 0 1 21M13 9l20 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>Abre a tua caixa!</div></div>
+<div class="intro-edition">BOWL STUDIO <span> / </span> PORTUGAL</div></section>
+<section id="bench" inert aria-label="Bancada de preparação">
+<div class="ingredients"><div class="station-title"><span>Ingredientes</span><div class="pager"><button id="prev" aria-label="Ingredientes anteriores">‹</button><output id="pageNumber">1/2</output><button id="next" aria-label="Mais ingredientes">›</button></div></div><div id="pans" class="pans"></div></div>
+<div class="sauces"><div class="station-title">Molhos da casa</div><div id="bottles"></div><label class="garnish-choice">Acabamento <select id="garnish"><option value="sesame">Sementes de sésamo</option><option value="onion">Cebola frita</option></select></label></div>
+<div class="sides"><div class="station-title">Acompanhamentos</div><div id="sides"></div></div>
+<div id="box"><div id="bowl" role="button" tabindex="0" aria-label="Bowl, colocar ingrediente"></div><div id="sideSpot" role="button" tabindex="0" aria-label="Colocar acompanhamento"><div class="side-note"><img src="assets/logo.svg" alt=""><span>O teu extra<br>fica aqui.</span></div></div></div>
+<div class="mobile-tabs" aria-label="Zona da bancada"><button data-zone="ingredients" aria-pressed="true">Ingredientes</button><button data-zone="sauces">Molhos</button><button data-zone="sides">Extras</button></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="controls"><div class="steps" aria-label="Progresso"><span data-step="base"><i>1</i>Base</span><span data-step="protein"><i>2</i>Proteína</span><span data-step="topping"><i>3</i>Toppings</span><span data-step="sauce"><i>4</i>Molho</span><span data-step="side"><i>5</i>Extra</span></div><div class="price"><small>Total demo</small><strong id="total">0,00 €</strong></div><button id="finish" class="primary" disabled>Finalizar o meu bowl ↗</button><div class="edit"><button id="undo" title="Desfazer (Ctrl/Z)" aria-label="Desfazer">↶</button><button id="reset" title="Recomeçar" aria-label="Recomeçar">⟳</button></div></div></section>
+</main>
+<footer><span>Projeto conceitual não oficial — Desenvolvido pela <a href="https://mglgrowth.eu/" target="_blank" rel="noopener">MGL Growth</a></span><span>PORTUGAL <b>✳</b></span></footer>
+<dialog id="helpDialog"><button id="closeHelp" class="close" aria-label="Fechar">×</button><h2>Como funciona</h2><ol><li>Começa pela base. Arrasta uma porção da bandeja para o bowl.</li><li>Junta proteínas e toppings. Agarra um frasco e desenha o molho sobre os ingredientes.</li><li>Coloca um extra no compartimento ao lado e finaliza para veres o teu talão.</li></ol><p>Também podes selecionar um ingrediente e tocar no destino. Com o teclado, usa Tab e Enter para adicionar diretamente. Esc cancela a seleção.</p><small>Experiência conceptual com valores demonstrativos.</small></dialog>
+</body></html>

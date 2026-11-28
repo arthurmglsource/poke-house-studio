@@ -1,0 +1,13 @@
+body{background:#c4bcb7 url('assets/counter-steel.webp') center/cover fixed}
+#lid{aspect-ratio:1.58;background:transparent url('assets/box-closed.webp') center/contain no-repeat;filter:drop-shadow(8px 23px 18px #3623236a)}
+#box{aspect-ratio:1.9;background:url('assets/box-open.webp') center/100% 100% no-repeat;filter:drop-shadow(5px 13px 12px #36232364)}
+#bowl{position:absolute;left:9.5%;top:2%;width:40%;aspect-ratio:1;background:url('assets/bowl-paper.webp') center/100% 100% no-repeat;border-radius:50%;filter:drop-shadow(3px 5px 5px #36232355)}
+#sideSpot{position:absolute;left:62%;top:16%;width:31%;height:57%;display:grid;place-items:center;border-radius:7px}
+.bottle{aspect-ratio:.34;position:relative;background:var(--bottle-photo,url('assets/bottle-ponzu.webp')) center/contain no-repeat;filter:drop-shadow(2px 5px 4px #36232340)}
+.bottle span{position:absolute;left:50%;top:71%;translate:-50% 0;background:#f4c7cd;padding:2px 3px;border-radius:2px;color:#561621;font:bold clamp(6px,.65vw,10px)/1 Arial,sans-serif;white-space:nowrap}
+
+@media(pointer:fine){
+ body.open{cursor:url('assets/glove-open.svg') 16 12,auto}
+ body.open button:not(:disabled),body.open [role=button]{cursor:url('assets/glove-point.svg') 16 3,pointer}
+ body.open.is-holding,body.open.is-holding *{cursor:url('assets/glove-grab.svg') 18 15,grabbing!important}
+}
